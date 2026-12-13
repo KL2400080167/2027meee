@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.sqlite3
+zaarah_journal.json
+.env
+.env.*
+!.env.example
+.vercel/
